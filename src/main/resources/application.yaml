@@ -1,3 +1,12 @@
 spring:
   application:
     name: pvvcopias
+  datasource:
+    url: jdbc:postgresql://localhost:5432/pvvcopias
+    username: postgres
+    password: 123
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
